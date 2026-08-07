@@ -1,0 +1,41 @@
+# Python Virtual Environment
+.venv/
+venv/
+ENV/
+*.venv
+
+# Python Cache & Compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Model Weights & Compiled Models (Auto-downloaded/exported)
+backend/yolov8*.pt
+backend/*_openvino_model/
+yolov8*.pt
+*_openvino_model/
+
+# Uploaded Files
+backend/uploads/*
+uploads/*
+
+# Frontend node_modules & build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.app.tsbuildinfo
+frontend/tsconfig.node.tsbuildinfo
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Agent & System specific dirs
+.agent/
+.gemini/

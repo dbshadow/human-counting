@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+numpy
+opencv-python
+websockets
+pydantic
+ultralytics
+openvino
+torch
+torchvision
+python-multipart
